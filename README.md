@@ -11,17 +11,30 @@
 ### ●	System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-Step 1: Create or open the part model in Autodesk Fusion 360 and check that its dimensions and geometry are correct.
-Step 2: Export the model from Fusion 360 as an STL file. Save it in a folder that is easy to find.
-Step 3: Open Ultimaker Cura and select the 3D printer that will be used. Confirm that the printer, nozzle, and filament settings match the actual machine and material.
-Step 4: Import the STL file into Cura by choosing Open File or dragging the file onto the build plate. Check that the model appears correctly and fits within the printer's build volume.
-Step 5: Position the model on the build plate. Adjust its orientation if needed, and choose suitable print settings such as layer height, infill, supports, and build-plate adhesion.
-Step 6: Click Slice. Review the sliced model in Preview, including the layer view and estimated material and print time. Correct the model placement or settings and slice again if necessary.
-Step 7: Save or export the sliced file as G-code using Cura's Save to File or Save to Removable Drive option. Use a descriptive filename and save it to a USB drive if the printer accepts files from USB.
-Step 8: Transfer the G-code to the printer using its supported method. Check the build plate and load the correct filament, then select the G-code file on the printer and start the print.
+Step 1:- Check all Electrical connections.
+Step 2:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option as shown in below figure.
 
+Step 3:- select the Pan option and select the extruder (left of right) for printing the design and then after select the Repair option for auto correction of design of software parameter as shown in below figure.
+
+Step 4.:- select the Move option for design print position in build tack plate and then after select the Rotate option for rotate the design easily printed and used low print material as shown in below figure.
+
+Step 5.:- select the Scale option for design scale according to build plate area and then after click the start option and select printing option standard as shown in below figure.
+
+Step 6.:- After completing all settings then click the Slice option and export the file in gcode format.
+
+
+Step 7.:- After generating the gcode format then follow the these instruction as shown in below figure.
+1. Switch on the 3d printer.
+2. Place your Pen drive in USB.
+3. Clean the surface bed plate.
+4. Load filament into the required extruder as per the requirement.
+5. Wait until the nozzle & bed plate comes into the required temperature.
+6. Close the doors of the 3d printer.
+7. Open the file from the USB storage and select the Print option.
+ 
 ## Output:
-<img width="1172" height="535" alt="Screenshot 2026-12-02 174430" src="https://github.com/user-attachments/assets/7401c35a-1151-40b3-907d-5af1ad770e7b" />
+<img width="642" height="377" alt="Screenshot 2026-12-02 175456" src="https://github.com/user-attachments/assets/0927ead2-b531-429c-b4fc-e3a20ff54958" />
+<img width="1081" height="643" alt="Screenshot 2026-12-02 175525" src="https://github.com/user-attachments/assets/60a07672-0048-4d35-ace3-953b729051ef" />
 
 ### Name: LOVINA.M
 ### Register Number: 26019116
